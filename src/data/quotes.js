@@ -1,0 +1,22 @@
+export const quotes = [
+  { id: '1', text: 'The future depends on what you do today.', author: 'Mahatma Gandhi', category: 'Action' },
+  { id: '2', text: 'Success is the sum of small efforts, repeated day in and day out.', author: 'Robert Collier', category: 'Success' },
+  { id: '3', text: 'It always seems impossible until it is done.', author: 'Nelson Mandela', category: 'Courage' },
+  { id: '4', text: 'Believe you can and you are halfway there.', author: 'Theodore Roosevelt', category: 'Belief' },
+  { id: '5', text: 'Do what you can, with what you have, where you are.', author: 'Theodore Roosevelt', category: 'Action' },
+  { id: '6', text: 'The secret of getting ahead is getting started.', author: 'Mark Twain', category: 'Progress' },
+  { id: '7', text: 'Dream big and dare to fail.', author: 'Norman Vaughan', category: 'Dreams' },
+  { id: '8', text: 'Quality is not an act, it is a habit.', author: 'Aristotle', category: 'Excellence' },
+  { id: '9', text: 'Your time is limited, so do not waste it living someone else’s life.', author: 'Steve Jobs', category: 'Life' },
+  { id: '10', text: 'A little progress each day adds up to big results.', author: 'Satya Nani', category: 'Progress' },
+  { id: '11', text: 'The best way to predict the future is to create it.', author: 'Peter Drucker', category: 'Vision' },
+  { id: '12', text: 'Start where you are. Use what you have. Do what you can.', author: 'Arthur Ashe', category: 'Action' },
+  { id: '13', text: 'Great things are done by a series of small things brought together.', author: 'Vincent van Gogh', category: 'Growth' },
+  { id: '14', text: 'Happiness depends upon ourselves.', author: 'Aristotle', category: 'Happiness' },
+  { id: '15', text: 'Turn your wounds into wisdom.', author: 'Oprah Winfrey', category: 'Wisdom' },
+  { id: '16', text: 'What we think, we become.', author: 'Buddha', category: 'Mindset' },
+  { id: '17', text: 'Stay hungry. Stay foolish.', author: 'Steve Jobs', category: 'Curiosity' },
+  { id: '18', text: 'The only way to do great work is to love what you do.', author: 'Steve Jobs', category: 'Purpose' },
+  { id: '19', text: 'Opportunities do not happen. You create them.', author: 'Chris Grosser', category: 'Opportunity' },
+  { id: '20', text: 'Everything you can imagine is real.', author: 'Pablo Picasso', category: 'Creativity' }
+];
